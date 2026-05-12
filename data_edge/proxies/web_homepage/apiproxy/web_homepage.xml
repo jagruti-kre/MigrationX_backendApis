@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="16" name="web_homepage">
+    <Basepaths>/apiscope100and200</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1533841412160</CreatedAt>
+    <CreatedBy>sandesh.gawali@perficient.com</CreatedBy>
+    <Description></Description>
+    <DisplayName>web_homepage</DisplayName>
+    <LastModifiedAt>1612290983119</LastModifiedAt>
+    <LastModifiedBy>sushobhan.mondal@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:b91600ba484605557c2b3906020826e4a3df401b9bbaf93d5e1579f3a7692f40db15eb6389edf3c62856ba0b40f17e80f139e6cb068d46d511d8344edab9848f:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>JS_ExtractVarMock</Policy>
+        <Policy>am_dcEnvVars</Policy>
+        <Policy>am_mockResponse</Policy>
+        <Policy>fc_corsHandler</Policy>
+        <Policy>fc_faultHandler</Policy>
+        <Policy>fc_validateAccess</Policy>
+        <Policy>js_addIDs</Policy>
+        <Policy>js_addTempID</Policy>
+        <Policy>js_fixTargetPath</Policy>
+        <Policy>js_testResult</Policy>
+        <Policy>kvm_retrieveEnvironmentVars</Policy>
+        <Policy>kvm_retrieveMockResponse</Policy>
+        <Policy>kvm_retrieveUserId</Policy>
+        <Policy>rf_badResponse</Policy>
+        <Policy>rf_unknownRequest</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>web_homepage</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources>
+        <Resource>jsc://JS_ExtractVarMock.js</Resource>
+        <Resource>jsc://js_addIDs.js</Resource>
+        <Resource>jsc://js_addTempID.js</Resource>
+        <Resource>jsc://js_fixTargetPath.js</Resource>
+        <Resource>jsc://js_testResult.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

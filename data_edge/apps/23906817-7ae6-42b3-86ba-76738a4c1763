@@ -1,0 +1,28 @@
+{
+  "apiProducts" : ["product1"],
+  "appFamily" : "default",
+  "appId" : "23906817-7ae6-42b3-86ba-76738a4c1763",
+  "attributes" : [ ],
+  "callbackUrl" : "",
+  
+  
+  "credentials" : [ {
+    "apiProducts" : [ {
+      "apiproduct" : "product1",
+      "status" : "approved"
+    } ],
+    "attributes" : [ ],
+    "consumerKey" : "fhBfKihz0UaCszHvpVGcixKwiF3jFHpO",
+    "consumerSecret" : "fD7ZunIBGqi1YfHY",
+    "expiresAt" : -1,
+    "issuedAt" : 1674028613620,
+    "scopes" : [ ],
+    "status" : "approved"
+  } ],
+  "developerId" : "eba74dec-a835-4f1e-8ab6-0603ca482be6",
+  
+  
+  "name" : "gbmFB570YQS7ql48EKez",
+  "scopes" : [ ],
+  "status" : "approved"
+}

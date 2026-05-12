@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="am_dcEnvVars">
+    <DisplayName>am_dcEnvVars</DisplayName>
+    <Properties/>
+    <Set>
+        <Headers>
+            <Header name="X-DEBUGID">{apigee.client_id}</Header>
+        </Headers>
+    </Set>
+    <AssignVariable>
+        <Name>MemberAPI.EnvironmentProperties.targetEnvPath.easyaccess</Name>
+        <Ref>private.MemberAPI.targetEnvPath_easyaccess</Ref>
+        <Value>badpath</Value>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>EnvironmentProperties.targetEnvPath.easyaccess.getfinbalance</Name>
+        <Ref>private.MemberAPI.targetEnvPath_easyaccess_getfinbalance</Ref>
+        <Value>badpath</Value>
+    </AssignVariable>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>

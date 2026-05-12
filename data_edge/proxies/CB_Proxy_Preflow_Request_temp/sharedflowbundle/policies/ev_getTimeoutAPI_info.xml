@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables async="false" continueOnError="false" enabled="true" name="ev_getTimeoutAPI_info">
+    <DisplayName>ev_getTimeoutAPI_info</DisplayName>
+    <Properties/>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <JSONPayload>
+        <Variable name="timeoutAPI0">
+            <JSONPath>$.{proxyPath}.timeoutAPI0</JSONPath>
+        </Variable>
+    </JSONPayload>
+    <Source clearPayload="false">timeoutAPI</Source>
+</ExtractVariables>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="am_get_manual_trip_circuit_var">
+    <DisplayName>am_get_manual_trip_circuit_var</DisplayName>
+    <Properties/>
+    <AssignVariable>
+        <Name>ManualTripCircuitVar</Name>
+        <Ref>private.ManualTripCircuitVar</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>authorization_token</Name>
+        <Ref>private.authorization_token</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>email</Name>
+        <Ref>private.email</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>email_enable_disable</Name>
+        <Ref>private.email_enable_disable</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>template_id</Name>
+        <Ref>private.template_id</Ref>
+    </AssignVariable>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>

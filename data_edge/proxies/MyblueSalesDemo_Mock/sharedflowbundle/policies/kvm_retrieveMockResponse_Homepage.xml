@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_Homepage" mapIdentifier="MyBlue_Sales_Demo_Homepage">
+    <DisplayName>kvm_retrieveMockResponse_Homepage</DisplayName>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter ref="useridin"/>
+        </Key>
+    </Get>
+    <!--<Get assignTo="private.getvitalstelehealthdetails" index="5">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getconsentinfo" index="6">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getvitalsmemberinfo" index="7">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getfamilydeductibles" index="8">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getnetworkssummary" index="9">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getplansbenefitslist" index="10">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getplansbenefitsservices" index="11">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getlimitationtext" index="12">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getsubscribercert" index="13">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getauthreferral" index="14">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getbenefittext" index="15">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getinboxmessages" index="16">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getmessagedetail" index="17">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.updatememalerts" index="18">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.geteoblist" index="19">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.gettaxforms" index="20">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getdemographicinfo" index="21">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getmemprofilev2" index="22">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getdependents" index="23">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getclaimssummaryamounts" index="24">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getbrandclaimssummary" index="25">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getpreferences" index="26">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getprogramgroups" index="27">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.benefitenhanceddetails" index="28">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.issearchenabled" index="29">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getclaimdetails" index="30">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getclaimssummary" index="31">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--<Get assignTo="private.getindividualdeductibles" index="32">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--begin - placeholder-->
+    <!--<Get assignTo="private.***" index="**">-->
+    <!--    <Key>-->
+    <!--        <Parameter ref="useridin"/>-->
+    <!--    </Key>-->
+    <!--</Get>-->
+    <!--end - placeholder-->
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

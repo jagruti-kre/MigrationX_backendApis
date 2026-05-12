@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlowBundle revision="2" name="Common_API_Datadog_Detail_V1">
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1620324072218</CreatedAt>
+    <CreatedBy>vamsi.sanagapally@bcbsma.com</CreatedBy>
+    <Description>undefined</Description>
+    <DisplayName>KVM-Logging</DisplayName>
+    <LastModifiedAt>1620324072218</LastModifiedAt>
+    <LastModifiedBy>vamsi.sanagapally@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:b301d09f4209eff9539ee88b6a54b6d1eea460848f3206c88d441f946b66366787baf93179350ed0b528b38e9a96c4e2e3413125b9ffab586cac40b4891c51df:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>AM-SetDateFormat</Policy>
+        <Policy>JS-RequestParametersV1</Policy>
+        <Policy>KVM_CommonAPIDatadogDetailV1</Policy>
+    </Policies>
+    <Resources>
+        <Resource>jsc://JS-RequestParametersV1.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <subType>SharedFlow</subType>
+    <SharedFlows>
+        <SharedFlow>default</SharedFlow>
+    </SharedFlows>
+</SharedFlowBundle>

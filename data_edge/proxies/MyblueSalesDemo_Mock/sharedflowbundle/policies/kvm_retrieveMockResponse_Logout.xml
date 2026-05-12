@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_Logout" mapIdentifier="MyBlue_Sales_Demo_Logout">
+    <DisplayName>kvm_retrieveMockResponse_Logout</DisplayName>
+    <Get assignTo="private.kvmResponse" index="1">
+        <Key>
+            <Parameter>logout</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="am_emailAlert_payload">
+    <DisplayName>am_emailAlert_payload</DisplayName>
+    <Properties/>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <Set>
+        <Payload contentType="application/json" variablePrefix="%" variableSuffix="#">
+          {
+  "personalizations": [
+    {
+    "dynamic_template_data": {
+              "APIName": "TestAPI"
+      },
+	
+      "to": [
+        {
+          "email": "snehansu.bhuyan@bcbsma.com",
+          "name": "Snehansu"
+        }
+      ]
+
+    }]
+  ,
+  "from": {
+    "email": "donotreply@bcbsma.com",
+    "name": "Blue Cross Blue Shield of MA"
+  },
+  "template_id": "d-1563f0bed2f34ca790e11da2228ba647"
+}
+        </Payload>
+    </Set>
+    <AssignVariable>
+        <Name>myRequest</Name>
+        <Ref>message.content</Ref>
+    </AssignVariable>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>

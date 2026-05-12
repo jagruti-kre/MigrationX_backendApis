@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="KVM_RetrieveAPIDetails" mapIdentifier="CB_Report">
+    <DisplayName>KVM_RetrieveAPIDetails</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.hourmincache">
+        <Key>
+            <Parameter ref="hourminname"/>
+        </Key>
+    </Get>
+    <Get assignTo="private.CBDate">
+        <Key>
+            <Parameter>CBDate</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.targetdetails">
+        <Key>
+            <Parameter ref="apiname"/>
+        </Key>
+    </Get>
+    <Get assignTo="private.CBDaily">
+        <Key>
+            <Parameter>CBDailyAPIDetails</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

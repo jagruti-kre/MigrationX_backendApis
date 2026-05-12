@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveUserId" mapIdentifier="MyBlue_Sales_Demo_UID">
+    <DisplayName>kvm_retrieveUserId</DisplayName>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.validUserId">
+        <Key>
+            <Parameter>salesdemo_users</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

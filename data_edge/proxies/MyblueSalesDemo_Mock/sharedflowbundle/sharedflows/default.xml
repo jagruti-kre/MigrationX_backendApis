@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlow name="default">
+    <Step>
+        <Name>ParseJsonResponse</Name>
+        <Condition>(proxy.pathsuffix != "/logout") and (proxy.pathsuffix != "/citysearch") and (proxy.pathsuffix != "/getindividualdeductibles")</Condition>
+    </Step>
+    <Step>
+        <Name>EV-GetUserIdIn</Name>
+        <Condition>(proxy.pathsuffix == "/getindividualdeductibles")</Condition>
+    </Step>
+    <Step>
+        <Name>JS_CaseInsensitive</Name>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveUserId</Name>
+        <Condition>(proxy.pathsuffix != "/logout")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Login</Name>
+        <Condition>(proxy.pathsuffix == "/memberlogin") or (proxy.pathsuffix == "/getpostlogindetails")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Homepage</Name>
+        <Condition>(proxy.pathsuffix == "/gethomepageinfo") or (proxy.pathsuffix == "/myaccountinfo") or (proxy.pathsuffix == "/getfinancebalance") or (proxy.pathsuffix == "/issearchenabled")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Preferences</Name>
+        <Condition>(proxy.pathsuffix == "/getprogramgroups") or (proxy.pathsuffix == "/getpreferences") or (proxy.pathsuffix == "/getconsentinfo")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Claims</Name>
+        <Condition>(proxy.pathsuffix == "/getclaimssummary") or (proxy.pathsuffix == "/getclaimdetails") or (proxy.pathsuffix == "/getclaimprocessingstatus") or (proxy.pathsuffix == "/getclaimbenefitslink")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_PAndB</Name>
+        <Condition>(proxy.pathsuffix == "/getplansbenefitslist") or (proxy.pathsuffix == "/getplansbenefitsservices") or (proxy.pathsuffix == "/getplansbenefitdetails") or (proxy.pathsuffix == "/getlimitationtext") or (proxy.pathsuffix == "/getbenefittext") or (proxy.pathsuffix == "/getauthreferral") or (proxy.pathsuffix == "/getsubscribercert") or (proxy.pathsuffix == "/benefitenhanceddetails")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Insurance</Name>
+        <Condition>(proxy.pathsuffix == "/getindividualdeductibles") or (proxy.pathsuffix == "/getfamilydeductibles") or (proxy.pathsuffix == "/gettelehealtheligibilitydetails")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_TaxForms</Name>
+        <Condition>(proxy.pathsuffix == "/gettaxforms")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_MyInbox</Name>
+        <Condition>(proxy.pathsuffix == "/updatememalerts") or (proxy.pathsuffix == "/getinboxmessages") or (proxy.pathsuffix == "/getmessagedetail")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_ClaimsEOB</Name>
+        <Condition>(proxy.pathsuffix == "/geteoblist")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Financials</Name>
+        <Condition>(proxy.pathsuffix == "/getclaimssummaryamounts") or (proxy.pathsuffix == "/getbrandclaimssummary")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_MyProfile</Name>
+        <Condition>(proxy.pathsuffix == "/getmemprofile") or (proxy.pathsuffix == "/getdependents") or (proxy.pathsuffix == "/getdemographicinfo")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FAD</Name>
+        <Condition>(proxy.pathsuffix == "/getvitalstelehealthdetails") or (proxy.pathsuffix == "/getnetworkssummary") or (proxy.pathsuffix == "/getvitalsmemberinfo") or (proxy.pathsuffix == "/getproceduressummary") or (proxy.pathsuffix == "/vitalstooltipsinfo") or (proxy.pathsuffix == "/getprofessionalratings")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_MyDoctor</Name>
+        <Condition>(proxy.pathsuffix == "/getmembasicinfo") or (proxy.pathsuffix == "/getrecentvisits") or (proxy.pathsuffix == "/getvisitdetails")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Fitness</Name>
+        <Condition>(proxy.pathsuffix == "/getfitnessbenefits")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Logout</Name>
+        <Condition>(proxy.pathsuffix == "/logout")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Medications</Name>
+        <Condition>(proxy.pathsuffix == "/getrecentrx") or (proxy.pathsuffix == "/getrxdetails") or (proxy.pathsuffix == "/getdependentrecentrx")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_Cards</Name>
+        <Condition>(proxy.pathsuffix == "/getcardpage") or (proxy.pathsuffix == "/getfamilycards")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FadCity</Name>
+        <Condition>(proxy.pathsuffix == "/citysearch")  or (proxy.pathsuffix == "/getvitalsdataupdate")</Condition>
+    </Step>
+    <Step>
+        <Name>JS-SetSearchKey</Name>
+        <Condition>(proxy.pathsuffix == "/autocomplete")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FadAutoComplete</Name>
+        <Condition>(proxy.pathsuffix == "/autocomplete")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FADProviders</Name>
+        <Condition>(proxy.pathsuffix == "/searchbyproviders")</Condition>
+    </Step>
+    <Step>
+        <Name>JS-SetProfileKey</Name>
+        <Condition>(proxy.pathsuffix == "/professionalprofile") or (proxy.pathsuffix == "/facilityprofile")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FADProfile</Name>
+        <Condition>(proxy.pathsuffix == "/professionalprofile") or (proxy.pathsuffix == "/facilityprofile")</Condition>
+    </Step>
+    <Step>
+        <Name>JS-SetProfessionalKey</Name>
+        <Condition>(proxy.pathsuffix == "/searchbyprofessional")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_FADProfessional</Name>
+        <Condition>(proxy.pathsuffix == "/searchbyprofessional")</Condition>
+    </Step>
+    <Step>
+        <Name>JS-SetCardName</Name>
+        <Condition>(proxy.pathsuffix == "/imagetopdf")</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_retrieveMockResponse_CardImage</Name>
+        <Condition>(proxy.pathsuffix == "/imagetopdf")</Condition>
+    </Step>
+    <Step>
+        <Name>JS_ExtractVarMock</Name>
+        <Condition>(searchKey != "target")</Condition>
+    </Step>
+</SharedFlow>

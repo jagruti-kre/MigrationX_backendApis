@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="JS_ExtractAPIDetails" version="SHA-512:d470b38fea89e24cdad2954272d90abf7000e74cb24e6365d9f9437f74695bd76fab3602f6771e9a8a49e4f01a4828ff14d66f5b6346c33cd7d83f72413a5935"/>
+        <VersionInfo resourceName="JS_FormKeyName" version="SHA-512:06d92f11b97ec81e3d1bf4da31395097ec083cac60e9ba6a707ac5c8b1dbf12a005ba68ca8e9e4b4cffe2f01324a7449fbfbadaf61f73d5e005af2fc470f668c"/>
+        <VersionInfo resourceName="KVM_Create_Update_Entriess" version="SHA-512:97974e42ae85054faf60ccfdcaf4dd38dc5afb2bc52b80ce3186e2ffa775ddbf393510a156af713aa7c52f2c9c40394dc64da8494167e74b272a495784362b20"/>
+        <VersionInfo resourceName="KVM_RetrieveAPIDetails" version="SHA-512:366090b3b62c0b85de3e8ba139ff1b6160587483c4696c3256723825d2199dffdcc54b5c2b0322d4db5f2315f162db51fe4392ea193d63beba8c7043f938948b"/>
+        <VersionInfo resourceName="LookupCountValue" version="SHA-512:7c0c83dcce4b873aa47bc5727562c913cdd13b2cae25eeed36155b8fca0282794f59dc5d4206c72a1adc69df02cdb682425ebdc4c9d98105c5a4dcf722192fa4"/>
+        <VersionInfo resourceName="PopulateCountValue" version="SHA-512:a60bd4008135e2042d94d7169d90463d9959dcb7d973d6c1eec41665d68e6c5b8899f00b6c07a5c9d2cf26f4b7f8610018bac0b6c717f2591fb75196b28479ca"/>
+        <VersionInfo resourceName="am cb_details" version="SHA-512:3de259b7c0a2b20127c824ca43b8b30dccbb75ebe8fa937ae13acb4d279148a55bea8d1b1b0e87aa9aece05489294d8bb29bc63eaca27029b64e787507ba0d0a"/>
+        <VersionInfo resourceName="am_emailAlert_payload" version="SHA-512:77feaa0799266bd7874b7f4372720072e0e44bf56e861e748bf79f6e538fe81374adaed365595e6a6eb6b232615369cdd531378596a15164183650081a9a050d"/>
+        <VersionInfo resourceName="am_get_manual_trip_circuit_var" version="SHA-512:7047583b8f660bf3fb9e450e2616e44080757510d85e0c252df29ffbfa5c2de23419f17f07d69b6e70b2e61181923b86f5af43aea156a269a7b122faf6d91590"/>
+        <VersionInfo resourceName="am_trip_circuit_value" version="SHA-512:3d668e58868775f426e771698f57767c4dc2d2cd4ab5dc7ac38772b9438486fb7ea355aac4191fee673a287c463f5e0cc5fdb834d1ce7e16a5e3d135e3b40f7e"/>
+        <VersionInfo resourceName="ev_getTimeoutAPI_info" version="SHA-512:2eb280c0cdb96d555a006d62dfca4a6256f8829c5661e2caf2066b4cdef3ec9338b7eb470662640e486c2106bc80fe168298ffac684929c8a716deb2155d4e1a"/>
+        <VersionInfo resourceName="js_count_maxTimeout" version="SHA-512:db66d449ea9e0f25d78f8edc6063fdfcbc8800ad73329f8d7e0bdebdd3135198c81d760457d0b9df7afd1bae2d09b8b7e808d4d7ca09d92d629e3f16148a8919"/>
+        <VersionInfo resourceName="js_setValues" version="SHA-512:087756e6a712eb59f8de487a7a44511cbb07253ff95b970277d7fee20fdec0b8679dbf837e79099436fc89dad950d929309f5fb899828a9ae74d6f23eed85534"/>
+        <VersionInfo resourceName="kvm-getCircuitBreaker" version="SHA-512:f08d97801f0ba4a5c0de66908650c38c6f390af5fc4d426ee0fa6ac6b03738e5f97b0344667251237a2e3ed5c78a68e3cd0c731a441d3a628359a6ab50697190"/>
+        <VersionInfo resourceName="kvm-get_manual_CircuitBreaker" version="SHA-512:02e86253014292d20973568ef6675bf75809da608945fdb9481c6e37555d1647ecf521f6489d6197bd47d1f654c75eb37fc2ad099f5461f8c9fa3351ef85d88e"/>
+        <VersionInfo resourceName="kvm_delete_timeoutAPI" version="SHA-512:52f280ea3994903fa54c8237d6c514d2a09beb2d0d01cf85ae4167750ee4c2332dc92c5d3a22656eb26988b10b469d674c108aafe78ffa44befabf9c9319cb54"/>
+        <VersionInfo resourceName="kvm_get_manual_trip_circuit_var" version="SHA-512:656f88a60433007cb82e193eb1a57662cecc39fadc40c02514ff4421a1432aade88e6b007d41116bba57c28b3d47ff8951d8404d6d53b8685a5e2d33a8071a5e"/>
+        <VersionInfo resourceName="kvm_update_timeoutAPI" version="SHA-512:46f39c6b3e9b26a101fe078eadda0311c40ac6c0b15348eae803bb36bd7461a7076e46418a5317eadfed0c0c2901e4cc3492d90018842c0c78826813c414568e"/>
+        <VersionInfo resourceName="lc_get_TimeoutAPI" version="SHA-512:dfb2175fec399b284287c4b1fa35b8f75c65da213fac2bc5dfd2274c9e8e9485c35ff8934065cac387ae5d23daa1b4faea473e4f5b5d78e824a34ca245619463"/>
+        <VersionInfo resourceName="lc_get_successAPI" version="SHA-512:e29d5ce5a1af8dcc7d6a6dda1a8886822a5e3fefb020f21e5d2c76733f5bfd4ddbda362602d26915bd7c57567def2a531532acd4a047d0bef2fa1c7ba5f285f6"/>
+        <VersionInfo resourceName="sc_emailAlert" version="SHA-512:7d319f9a5c864e413f09048992ff2b926b39a80281f4e72a710cf9e653641f5e7eb28e9207688f84b670432327c1a5f2250960e402996b7c2cc0bf050e47f481"/>
+    </Policies>
+    <ProxyEndpoints/>
+    <Resources>
+        <VersionInfo resourceName="jsc://JS_ExtractAPIDetails.js" version="SHA-512:1667e97bfc1734ae04a52d61abf0ac75a49d2d27cbf4266682fd12741f5e06eacfb829d3486a79d0d100b49e912fc91bae28b354485c89a878516e6ccf1d8cac"/>
+        <VersionInfo resourceName="jsc://JS_FormKeyName.js" version="SHA-512:4e77aac4ee018db3016e2872fcd421a00ba79935e3f51e4b0c5b233f416c58844cb5cf47c4ceae7e958f38c8072136fcb82e3be58128a72cc89d048569bc75d0"/>
+        <VersionInfo resourceName="jsc://js_count_maxTimeout.js" version="SHA-512:3265cc2934afef8cb2437773306eb0cb7c392caa55f4f21e4037a08cd3481d287f8bde7a31800927f3489b3f66f11e786a46ace6c665ba3a20d6d57baaa35e20"/>
+        <VersionInfo resourceName="jsc://js_setValues.js" version="SHA-512:8ce254f3436e511984fdc7a1347a4dff3a5084daf1f6ec7debefd3610067da4df0a2e18ae7997da219cf07782ffefdc844fb56fadc7adad7e6d1d437e87605c2"/>
+    </Resources>
+    <SharedFlows>
+        <VersionInfo resourceName="default" version="SHA-512:14629ba2ac5fba9244c40425bf319c247aea9993168807199db9f0d4c8f93f212eec767c4ff986d7418735bd7a43b12b4a56179d1c7bba2e18a64347ae3899ac"/>
+    </SharedFlows>
+    <TargetEndpoints/>
+</Manifest>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_FADProviders" mapIdentifier="MyBlue_Sales_Demo_Fad_SearchByProviders">
+    <DisplayName>kvm_retrieveMockResponse_FADProviders</DisplayName>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter>fad_providers</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="4" name="web_homepage_mybluesales">
+    <Basepaths>/apiscope100and200</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1612554468898</CreatedAt>
+    <CreatedBy>sushobhan.mondal@bcbsma.com</CreatedBy>
+    <Description></Description>
+    <DisplayName>web_homepage_mybluesales</DisplayName>
+    <LastModifiedAt>1616414801015</LastModifiedAt>
+    <LastModifiedBy>mohit.garg@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:fde93ef951b71f494879c65533156714c4c4479aec74439a13cd1cb3eca9e81c606afdfdd16ec8b08d59a13bba2ab10ecbd585167f2f54b1ea7a2ced664155dc:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>FC_RetrieveMock</Policy>
+        <Policy>FC_SetMockResponse</Policy>
+        <Policy>fc_corsHandler</Policy>
+        <Policy>fc_faultHandler</Policy>
+        <Policy>rf_unknownRequest</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>web_homepage_mybluesales</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints/>
+</APIProxy>

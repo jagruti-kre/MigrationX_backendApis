@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FlowCallout async="false" continueOnError="false" enabled="true" name="fc_faultHandler">
+    <DisplayName>fc_faultHandler</DisplayName>
+    <FaultRules/>
+    <Properties/>
+    <SharedFlowBundle>web_faultHandling</SharedFlowBundle>
+</FlowCallout>

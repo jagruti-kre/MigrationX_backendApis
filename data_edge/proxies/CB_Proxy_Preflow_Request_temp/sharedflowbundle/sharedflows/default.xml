@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlow name="default">
+    <Step>
+        <Name>js_setValues</Name>
+    </Step>
+    <Step>
+        <Name>lc_get_TimeoutAPI</Name>
+    </Step>
+    <Step>
+        <Name>ev_getTimeoutAPI_info</Name>
+        <Condition>(timeoutAPI != null)</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_get_manual_trip_circuit_var</Name>
+    </Step>
+    <Step>
+        <Name>am_get_manual_trip_circuit_var</Name>
+    </Step>
+    <Step>
+        <Name>lc_get_successAPI</Name>
+    </Step>
+    <Step>
+        <Name>kvm_delete_timeoutAPI</Name>
+        <Condition>(ManualTripCircuitVar != true)</Condition>
+    </Step>
+    <Step>
+        <Name>js_count_maxTimeout</Name>
+        <Condition>(timeoutAPI != null)</Condition>
+    </Step>
+    <Step>
+        <Name>kvm_update_timeoutAPI</Name>
+        <Condition>(failedProxy != null)</Condition>
+    </Step>
+    <Step>
+        <Name>kvm-getCircuitBreaker</Name>
+        <Condition>(failedProxy != null)</Condition>
+    </Step>
+    <!-- <Step>
+        <Name>kvm_get_manual_trip_circuit_var</Name>
+    </Step>
+    <Step>
+        <Name>am_get_manual_trip_circuit_var</Name>
+    </Step>-->
+    <Step>
+        <Name>kvm-get_manual_CircuitBreaker</Name>
+        <Condition>(ManualTripCircuitVar == true)</Condition>
+    </Step>
+    <Step>
+        <Name>am_trip_circuit_value</Name>
+        <!--<Condition>(failedProxy != null)</Condition>-->
+    </Step>
+    <!-- <Step>
+        <Name>sc_emailAlert</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>-->
+    <Step>
+        <Name>JS_FormKeyName</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+    <Step>
+        <Name>KVM_RetrieveAPIDetails</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+    <Step>
+        <Name>am cb_details</Name>
+    </Step>
+    <Step>
+        <Name>LookupCountValue</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+    <Step>
+        <Name>JS_ExtractAPIDetails</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+    <Step>
+        <Name>PopulateCountValue</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+    <Step>
+        <Name>KVM_Create_Update_Entriess</Name>
+        <Condition>(kvmvalue == true) and (email_enable_disable == true)</Condition>
+    </Step>
+</SharedFlow>

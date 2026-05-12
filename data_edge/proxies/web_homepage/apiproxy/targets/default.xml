@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TargetEndpoint name="default">
+    <Description/>
+    <FaultRules/>
+    <DefaultFaultRule name="defaultFaultRuleName">
+        <Step>
+            <Name>fc_faultHandler</Name>
+        </Step>
+    </DefaultFaultRule>
+    <PreFlow name="PreFlow">
+        <Request/>
+        <Response>
+            <Step>
+                <Name>js_testResult</Name>
+            </Step>
+            <Step>
+                <Name>rf_badResponse</Name>
+                <Condition>( my.badRequest == true )</Condition>
+            </Step>
+        </Response>
+    </PreFlow>
+    <PostFlow name="PostFlow">
+        <Request>
+            <Step>
+                <Name>js_fixTargetPath</Name>
+            </Step>
+        </Request>
+        <Response/>
+    </PostFlow>
+    <Flows/>
+    <HTTPTargetConnection>
+        <SSLInfo>
+            <Enabled>true</Enabled>
+        </SSLInfo>
+        <Properties>
+            <Property name="success.codes">1xx,2xx,3xx,5xx</Property>
+        </Properties>
+        <LoadBalancer>
+            <Server name="TS-MyblueMember"/>
+        </LoadBalancer>
+        <Path>{mytarget.path}</Path>
+    </HTTPTargetConnection>
+</TargetEndpoint>

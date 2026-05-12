@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="FC_RetrieveMock" version="SHA-512:f8e34e57092d1c6df97760bd661f2aaab38ddebaf60f3bf8da9afea0ee2603ee23510d89bd6100545e34bb5744acdded42ee5783f66706fd9f66461a2310dc5d"/>
+        <VersionInfo resourceName="FC_SetMockResponse" version="SHA-512:be319f01e0d7bf1c244abde11c6db4f06dea49019ae2dba56c0704d332835fb1ffbbe8953b1708084976953f2aecc91399741f1a0a4e780b491006feaf17716d"/>
+        <VersionInfo resourceName="fc_corsHandler" version="SHA-512:0d29a278eba07129d56da184e2303976ed723170c33613f2d2f2f9e8bf4f39fe3fbc3db1ac4b10812a6cfd3e7db1106335cf4ecc227b16f4a67aa014f521733d"/>
+        <VersionInfo resourceName="fc_faultHandler" version="SHA-512:30d0759e42b405ccd88cba0a2bd238f169325414214ea7e5e291c007e5f172c0eba03a52fef55ca87b9c203081b2393a98167408e5111518142275a1c2f06ffa"/>
+        <VersionInfo resourceName="rf_unknownRequest" version="SHA-512:e28acf8933d3132bb3821e18c484f2530cd03e43ad21a4bd130b21f8108324f8bfc79e6f6893c144568bfe44b954a4c873ef09e050c6ed74e2b661ac65c655e8"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="web_homepage_mybluesales" version="SHA-512:18f868f8583d5bfc76c2a4c50482eaf082b90b09b433412501011566aa069313cc860031e9d664a82ddf1fff02b4c9221e40ad1d65f921ccdc14288e211b26d8"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints/>
+</Manifest>

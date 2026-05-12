@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables name="ParseJsonResponse">
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <JSONPayload>
+        <Variable name="useridin">
+            <!--<JSONPath>$.useridin</JSONPath>-->
+            <JSONPath ignoreCase="true">$.useridin</JSONPath>
+        </Variable>
+    </JSONPayload>
+</ExtractVariables>

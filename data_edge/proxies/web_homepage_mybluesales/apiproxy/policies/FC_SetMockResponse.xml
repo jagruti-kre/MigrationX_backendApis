@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FlowCallout async="false" continueOnError="false" enabled="true" name="FC_SetMockResponse">
+    <DisplayName>FC_SetMockResponse</DisplayName>
+    <FaultRules/>
+    <Properties/>
+    <SharedFlowBundle>web_myblueSales_Mock_Response</SharedFlowBundle>
+</FlowCallout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="EV-GetUserIdIn" version="SHA-512:63014070b158840d0100c711aefbf229f54fbd29a3f5d6c477ec1626845619ccb74b192381b8abc8c59567a79e55740af5f6a92a8bd8ec18ce7007b90f6c260c"/>
+        <VersionInfo resourceName="JS-SetCardName" version="SHA-512:421be31b5d2f7afea39778b4ff622235584db950ee3e5a6a49b47430919e79ed7ba9ea13a17f9a30deaeb6b802f11ade8549910200a6adae48d6cd5def7682af"/>
+        <VersionInfo resourceName="JS-SetProfessionalKey" version="SHA-512:f5dc466bfa8658cbbdb0b2b5352eaa3eb7403688a277481c9e9caee639fe110f536f223778ebb51c9e923fea54cc4bf9e4684ede4bdeb2c19fb9a25962001342"/>
+        <VersionInfo resourceName="JS-SetProfileKey" version="SHA-512:a2b9fa2b93b80e435191a8a3bbeb7a66d0b7153665818a192dae2fba34340cbd97ddb4a7ba3aa6bfd12dca71d6e7f51c0ebc54dcd0210bf0067fbed3bacf28b9"/>
+        <VersionInfo resourceName="JS-SetSearchKey" version="SHA-512:399e12216e75377025b19527580f3f3cfdc914edabef9fba0fa0e1f192c69819cf01da4bf335d976d555df9e7d62d50382987ca2a6e94f829b95643afbf15603"/>
+        <VersionInfo resourceName="JS_CaseInsensitive" version="SHA-512:b5f1e19ef75b489febbfeb4f3c9e06189f3a9c7f4658fbf91e0a1c2ac6af82beae448583b943ec0007619d634c7a9973700ac05e0a9a8d86b477cab9ad97584f"/>
+        <VersionInfo resourceName="JS_ExtractVarMock" version="SHA-512:6733cf54f995e6f321f50724e2e61308026466fd02da2a2735a13b7b37a0dc73a866cd91af6eaee8039d712842f3d5d16d770a12f27dcb67b2f20fd697621bb7"/>
+        <VersionInfo resourceName="ParseJsonResponse" version="SHA-512:4513391aace2259ca5997d5191f81729b5161a3f9ca49fc1032629b720119aabe6f18a94062ce2cdf59c99ef51e8531fdb0bd6b592dea4e95209dc28848ec981"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_CardImage" version="SHA-512:8c4abf591de55ecf2dd9e5b95842e95e8f31a45eb9305335015f5f000a183cef7bf737786a56bb63c48c487c7f4f098ab2320b31efd290ca1bb136f1238a6101"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Cards" version="SHA-512:ff3d3b02bfb3e806c8d254b6ea99eb2b7e248393c777ba79404ffa0563b657f7b09ef3278b9ee2d84364cc0dbd1f7915dcf521b0464da1965cfa60f21984d934"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Claims" version="SHA-512:d013f99f7777699011132bfbb07ecab86b9317cc2b617e0b39e64af4b4510928ee04de0d907952dd1ad61b359afba1c26555109c6bb8ff52022be7c130f27a44"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_ClaimsEOB" version="SHA-512:823024b8ea15cebaa8c0f66a38d92242b35775a7d4311b5b01d7f0d59cda5fc61199d2484a554a0feb7f79c7cd040a41ca5df27d0f355407ff855503f86eec1e"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FAD" version="SHA-512:dc09da524f4d8f3df76ce05f59711a71fec20cd97a6aa8e33aa128d4ba0aac7cb6bc0f7d1ed5eef978411299cb53892741de28f9a4aa7afc8f686fd27184d502"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FADProfessional" version="SHA-512:8e8dff0ea663e038533fffa3e9e51d9eba71f95fa27ac8d008dc75d1727f04fd2c4ad6929155a58b2e2a09347ad8381f46861d4cd79c76f8d1337eb37063b393"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FADProfile" version="SHA-512:c98b4a701116e97d84258ae8cf751fc2b4ce875c4116afc0789a93c08d2572825dd8bdba3affe60a883c190905b5e9d92b0e86b2decfc97f95a391fc433c5068"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FADProviders" version="SHA-512:53709a473b316166a601be8901dbae2fd3d6af42af9c87c53b1b8b9d0ad52ea5873903a818e0468facb84d77117ac6f40d46fdbbf56cae288d4fabd971142461"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FadAutoComplete" version="SHA-512:3a5cfd4f839426ca98898072049aea2950f76ff3b8145e4b74e09e087978c8fa7211434fff56246d71973f922f7806d2dc2ef67c4ead45dada574be43bb118fb"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_FadCity" version="SHA-512:cc520b278c1978534f41ef0356ab684c9ff58c8626533457f31747d293cf47b26958f082cde522888c1e3c25b5b7e49bd950b8782c2672396d732b4b4e3d913f"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Financials" version="SHA-512:2e53800082db436a72f4e8a88b5ee30b2b024c37347cbe4103733d140828d6d840de233ae07ea5fc20f6a2a623b93bc90016701387572d410717a5aa728cd51e"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Fitness" version="SHA-512:7b41f58974e66c3af49e589a216d969ec1ee358c5601301e8079f7fb18699b0f58a7ef41e06452dae08393057264b7e39a71a70369d66ad8e184c7cf18290dce"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Homepage" version="SHA-512:8f5e28d279d8e6c2b75fd40451f2fb28d427271287bd6562083a20e1230e3e46dac0930b9a712db361daad038f9f841754d1ede957877240b2622830c1beab27"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Insurance" version="SHA-512:67d8e2e8e4c40562b3e901f92a37b89ee9184422c95864b7844dd17d0c7fb7c269ea7f78b91ccfc6ff73c3f03f6b0e73787d5514a8b27d06a3d262583a461e78"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Login" version="SHA-512:d4b377e38337eb63baa2f4fe9042c6519fae227798e46c8c3b00ac07b8b43001355c7dca2b79df031fba2f83b3ea959abf307c2dbe9460b190818f8366174866"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Logout" version="SHA-512:73c2e3d65d5422154e53c3a1ff8a344e45d42f6b718820556c73b9dfe69cd13cd3400635972536b1359a55b51e46961634d99f8bf2d989d491b47b8919380c21"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Medications" version="SHA-512:4863e110392ae1093b9d53787735bca6246eabfab35717732f4337f6e0808e064f0df700eca317840c859201e60f8d6ee988328e3a9c978efd150bb2bc7ee129"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_MyDoctor" version="SHA-512:4d840af83272612226ba70561c2061d3d0e31df510bd85d8fcd19a29368f3e2c049bfd86c83c9e9e16dda152d55300ae0384044ada2d766f1c4a6b7d8354f58f"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_MyInbox" version="SHA-512:078f7adff46ce424dd6b71000a2d2acec983a37361d4c619c7b3a96c6da1fa8d0c31769c5d20cd1cae3cc79aa07213206ac65aa1699b12ca56940b0ff0159ebe"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_MyProfile" version="SHA-512:06aea6030118096301cffbb68dbee4cac3a260184796788b2bfda0c1e29e8af7810dc2e372ba75873689cd6c8ef9a995aa49de4940700038a866f3707ca70b1e"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_PAndB" version="SHA-512:bbee36716d76c4f2a497754679fff825f9d2014822ed4bf22fb245410cd10d4fcffc12c9dba32ac309e21be5aad7e9a1c4bbb60be33a437015631d380cc7e6b3"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_Preferences" version="SHA-512:825c2e80fd911d6d6fad649cd7bd277c3cba135644f44c04a5299d5049bca1c1c8b992999e6a1498e07e2d78965da8f32dfc12474b28544f9b6a72ad2526fe06"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse_TaxForms" version="SHA-512:b01553a2c24563c262c4ca92aef05b9c8608a04086153ae0bd9a6aa1b25a9f137a872775225a1b550d6b42c7d909407d133243e224fb677376669e1fd1405805"/>
+        <VersionInfo resourceName="kvm_retrieveUserId" version="SHA-512:4609059c7758cf24612b749cacaa8026bca4abdcb57c9554f60419019d0b93d2faa8dc68e634b06714ee3cd7bc959b78e1823754b786f6a31d6d148ffe172345"/>
+    </Policies>
+    <ProxyEndpoints/>
+    <Resources>
+        <VersionInfo resourceName="jsc://JS-SetCardName.js" version="SHA-512:3dda2a74d92bc50c161617b317022d86c56c39d56eed2ce4ff6640da0d224f32cbc4b1ed827211521902789fe7a71125174cd141e53cce29b8c654acf7c973ce"/>
+        <VersionInfo resourceName="jsc://JS-SetProfessionalKey.js" version="SHA-512:7c8261df8f85535c8873c28dfac8e9a688de6f6de5b2fd8006af4d36124d1abac5b31295359b799b3e9df52dae2952907cf50a2cb64730a7e81d9c1876b7042b"/>
+        <VersionInfo resourceName="jsc://JS-SetProfileKey.js" version="SHA-512:a44f8f3e04fa3f8ad5a8d39462688414126324081b7b72b6f055ca5cd20da04e928720f58d459a64eb5738c66540de99b5387cc506e2f8b030ca412e425e6e93"/>
+        <VersionInfo resourceName="jsc://JS-SetSearchKey.js" version="SHA-512:0e0413250fe850b836285928eb70f90b4fa2141c823f58e4048e963eb7eefc7deb9ecb68011fdbfa4488584a43d7de38e8db328d185f40cb33d24eda2dba7387"/>
+        <VersionInfo resourceName="jsc://JS_CaseInsensitive.js" version="SHA-512:183a9d41c2db3a3149ef8c1e8be29298a56c44be650523efbc7d087a57dfce1c76ba209f36028b6c31fb5786a39141e2a489fe0ebec38ea5c932961f996488ac"/>
+        <VersionInfo resourceName="jsc://JS_ExtractVarMock.js" version="SHA-512:54a62995d1604217c8ef1530767ed76836e65b3d3a11229b382f00f44a0f69f8c718a966c59a6cc27240482c45ef11d381141b3c81ef9943fa8231d565c2f341"/>
+    </Resources>
+    <SharedFlows>
+        <VersionInfo resourceName="default" version="SHA-512:d49f94f01d70e1c4ca4e439b4afa54f67fd71483fc683bad2fce33cd0409b88b785bf571a2a5a146131e814bc267080544908be3ad6234812f2619a0c17f0204"/>
+    </SharedFlows>
+    <TargetEndpoints/>
+</Manifest>

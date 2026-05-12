@@ -1,0 +1,21 @@
+{
+  "apiResources" : [ ],
+  "approvalType" : "auto",
+  "attributes" : [ {
+    "name" : "access",
+    "value" : "public"
+  } ],
+  
+  
+  "description" : "",
+  "displayName" : "product1",
+  
+  
+  
+  "name" : "product1",
+  "proxies" : [ "SampleOne" ],
+  "quota" : "2",
+  "quotaInterval" : "1",
+  "quotaTimeUnit" : "minute",
+  "scopes" : [ ]
+}

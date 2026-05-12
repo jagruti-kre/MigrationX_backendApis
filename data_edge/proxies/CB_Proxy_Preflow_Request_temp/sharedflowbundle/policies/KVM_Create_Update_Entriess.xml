@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="KVM_Create_Update_Entriess" mapIdentifier="CB_Report">
+    <DisplayName>KVM_Create_Update_Entriess</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Put override="true">
+        <Key>
+            <Parameter>CBDailyAPIDetails</Parameter>
+        </Key>
+        <Value ref="apidetails"/>
+    </Put>
+    <Put override="true">
+        <Key>
+            <Parameter>CBDate</Parameter>
+        </Key>
+        <Value ref="CBDate"/>
+    </Put>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

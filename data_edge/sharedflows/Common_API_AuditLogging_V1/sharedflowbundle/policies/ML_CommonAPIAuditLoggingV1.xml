@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<MessageLogging async="false" continueOnError="false" enabled="true" name="ML_CommonAPIAuditLoggingV1">
+    <DisplayName>ML_CommonAPIAuditLoggingV1</DisplayName>
+    <BufferMessage>false</BufferMessage>
+    <Syslog async="true">
+        <FormatMessage>false</FormatMessage>
+        <Host>intake.logs.datadoghq.com</Host>
+        <Message>{private.api_key} { "message": "{request.header.X-TrackingId} |{request.header.X-ClientName}|{request.header.X-SubmitDateTime}|{system.timestamp}|{client.received.start.time}|{client.received.end.time}|{target.sent.start.timestamp}|{target.received.end.timestamp}|{client.sent.start.time}|{client.sent.end.time}|{organization.name}|{client.ip}|{client.port}|{environment.name}|{apiproduct.name}|{apiproxy.name}|{flowname}|{requestUrl}","ddtags": "env:{environment.name}","ddsource": "apigee","hostname": "{system.uuid}","service": "{apiproxy.name}","X-TrackingId": "{request.header.X-TrackingId}","X-ClientName": "{request.header.X-ClientName}","X-SubmitDateTime": "{request.header.X-SubmitDateTime}","system.timestamp": "{system.timestamp}","apigee_entryTime": "{timeFormatUTCMs(formatString1,client.received.start.timestamp)} UTC","request_endTime": "{timeFormatUTCMs(formatString1,client.received.end.timestamp)} UTC","request_target_startTime": "{timeFormatUTCMs(formatString1,target.sent.start.timestamp)} UTC","request_target_endTime": "{timeFormatUTCMs(formatString1,target.sent.end.timestamp)} UTC","response_target_startTime": "{timeFormatUTCMs(formatString1,target.received.start.timestamp)} UTC","response_target_endTime": "{timeFormatUTCMs(formatString1,target.received.end.timestamp)} UTC","response_startTime": "{timeFormatUTCMs(formatString1,client.sent.start.timestamp)} UTC","apigee_exitTime": "{timeFormatUTCMs(formatString1,client.sent.end.timestamp)} UTC","organization_name": "{organization.name}","environment_name": "{environment.name}","apiproxy_name": "{apiproxy.name}","flow_name": "{flowname}","request_url": "{requestUrl}","client_ip": "{client.ip}","client_port": "{client.port}","response_status_code":"{message.status.code}","response_reason_phrase":"{message.reason.phrase}"}</Message>
+        <PayloadOnly>true</PayloadOnly>
+        <Port>10516</Port>
+        <Protocol>tcp</Protocol>
+        <SSLInfo>
+            <Enabled>true</Enabled>
+            <IgnoreValidationErrors>false</IgnoreValidationErrors>
+        </SSLInfo>
+    </Syslog>
+    <logLevel>INFO</logLevel>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+</MessageLogging>

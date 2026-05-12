@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ProxyEndpoint name="web_homepage_mybluesales">
+    <Description/>
+    <FaultRules/>
+    <DefaultFaultRule name="defaultFaultRuleName">
+        <Step>
+            <Name>fc_faultHandler</Name>
+        </Step>
+    </DefaultFaultRule>
+    <PreFlow name="PreFlow">
+        <Request>
+            <Step>
+                <Name>FC_RetrieveMock</Name>
+            </Step>
+        </Request>
+        <Response>
+            <Step>
+                <Condition>mock == "true"</Condition>
+                <Name>FC_SetMockResponse</Name>
+            </Step>
+        </Response>
+    </PreFlow>
+    <PostFlow name="PostFlow">
+        <Request/>
+        <Response>
+            <Step>
+                <Name>fc_corsHandler</Name>
+            </Step>
+        </Response>
+    </PostFlow>
+    <Flows>
+        <Flow name="OptionsPreFlight">
+            <Request/>
+            <Response/>
+            <Condition>request.verb == "OPTIONS"</Condition>
+        </Flow>
+        <Flow name="gethomepageinfo">
+            <Description>This API is used for Authenticated Member(or a Registered Member) for gathering Home Page Information after login.</Description>
+            <Request/>
+            <Response/>
+            <Condition>(proxy.pathsuffix MatchesPath "/gethomepageinfo") and (request.verb = "POST")</Condition>
+        </Flow>
+        <Flow name="myaccountinfo">
+            <Description>This API is used for Authenticated Member for gathering Financial Balance(ALG or HEQ) Information after login.</Description>
+            <Request/>
+            <Response/>
+            <Condition>(proxy.pathsuffix MatchesPath "/myaccountinfo") and (request.verb = "POST")</Condition>
+        </Flow>
+        <Flow name="UnknownRequest">
+            <Description/>
+            <Request>
+                <Step>
+                    <Name>rf_unknownRequest</Name>
+                </Step>
+            </Request>
+            <Response/>
+        </Flow>
+    </Flows>
+    <HTTPProxyConnection>
+        <BasePath>/member/web/v1/homepage</BasePath>
+        <Properties/>
+        <VirtualHost>secure</VirtualHost>
+    </HTTPProxyConnection>
+    <RouteRule name="noroute"/>
+</ProxyEndpoint>

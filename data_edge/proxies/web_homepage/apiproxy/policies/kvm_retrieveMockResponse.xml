@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse" mapIdentifier="MyBlue_Sales_Demo_MockResponse">
+    <DisplayName>kvm_retrieveMockResponse</DisplayName>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.gethomepageinfo" index="1">
+        <Key>
+            <Parameter ref="request.header.userid"/>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_Login" mapIdentifier="MyBlue_Sales_Demo_Login">
+    <DisplayName>kvm_retrieveMockResponse_Login</DisplayName>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter ref="useridin"/>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

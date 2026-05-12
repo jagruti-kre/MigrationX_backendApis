@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlow name="default">
+    <Step>
+        <Name>KVM_CommonAPIDatadogDetailV1</Name>
+    </Step>
+    <Step>
+        <Name>AM-SetDateFormat</Name>
+    </Step>
+    <Step>
+        <Name>JS-RequestParametersV1</Name>
+    </Step>
+</SharedFlow>

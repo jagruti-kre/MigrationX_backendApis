@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" enabled="true" name="kvm_retrieveEnvironmentVars" mapIdentifier="Web_Temp_EnvironmentVariables" continueOnError="false">
+    <DisplayName>kvm_retrieveEnvironmentVars</DisplayName>
+    <Properties/>
+    <Get assignTo="private.MemberAPI.targetEnvPath_easyaccess" index="1">
+        <Key>
+            <Parameter>targetEnvPath_easyaccess</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.MemberAPI.targetEnvPath_easyaccess_getfinbalance" index="1">
+        <Key>
+            <Parameter>targetEnvPath_easyaccess_getfinancebalance</Parameter>
+        </Key>
+    </Get>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

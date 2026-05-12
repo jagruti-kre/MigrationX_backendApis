@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="AM-SetDateFormat" version="SHA-512:ed676a3ef3abb5350dcdae21a29549afe9cd54f16a87b1c67b9f8cf5cc55c1d5edb4492b5b4820119d3f2851bdcab31939de5862dfef6aee2311b5bd46781a7d"/>
+        <VersionInfo resourceName="JS-RequestParametersV1" version="SHA-512:699a985a8168a4b44fbf82a9ba5fc0a873d165635cfa7f5b747c8fa907170004ea92987aee09aa93c40c18e7a2f21f69ffcb8a65c773937c7c5add8ee70a6737"/>
+        <VersionInfo resourceName="KVM_CommonAPIDatadogDetailV1" version="SHA-512:23e1a31fc353332a578b039f987966266bd7e4f3e01b266caca2a198c20f9070d163398811bab91c868de64b6070ab56a26ff305d63f6139d2c1443b040a7367"/>
+    </Policies>
+    <ProxyEndpoints/>
+    <Resources>
+        <VersionInfo resourceName="jsc://JS-RequestParametersV1.js" version="SHA-512:fbdaf383047b4aba0a6fb53b2f2e6acbadb0b8c900fdc20e12092cf45008fc3456a2d96fa32e51d54a3b9bb94c10e767c8131ddc1f3e6fd21d661538986adeb3"/>
+    </Resources>
+    <SharedFlows>
+        <VersionInfo resourceName="default" version="SHA-512:e71f32924b34301970df06a6e49ffee598a94cf7abf1ba4b32ad10692e04c6c985549ee69d23354f70d62677eda7cbe369c8367491fa93aa7e0a05f48b7296c5"/>
+    </SharedFlows>
+    <TargetEndpoints/>
+</Manifest>

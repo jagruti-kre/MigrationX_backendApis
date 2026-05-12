@@ -61,6 +61,82 @@ class ApigeeXMigrator:
     # -------------------------------------------------------
     # ADD resource_exists HERE ↓↓↓
     # -------------------------------------------------------
+    def update_proxy_target_endpoint(self, proxy_name: str, target_server_name: str, proxy_folder: str) -> tuple[bool, str]:
+        """Update proxy target endpoint to use target server. Matches working script exactly."""
+        import re
+        import os
+        
+        # Use the exact same path construction as working script
+        proxy_path = os.path.join(proxy_folder, proxy_name, "apiproxy", "targets", "default.xml")
+        
+        if not os.path.exists(proxy_path):
+            return False, f"Proxy target file not found: {proxy_path}"
+        
+        try:
+            with open(proxy_path, "r", encoding="utf-8") as f:
+                content = f.read()
+        except (FileNotFoundError, PermissionError) as e:
+            return False, f"Cannot read proxy file {proxy_path}: {e}"
+        except UnicodeDecodeError as e:
+            return False, f"Encoding error reading {proxy_path}: {e}"
+
+        try:
+            if "<URL>" in content:
+                # Replace direct URL
+                updated_content = re.sub(
+                    r'<URL>.*?</URL>',
+                    f'<LoadBalancer>\n      <Server name="{target_server_name}"/>\n    </LoadBalancer>\n    <Path>/api/v1</Path>',
+                    content
+                )
+            elif "<LoadBalancer>" in content:
+                # Replace existing LoadBalancer
+                updated_content = re.sub(
+                    r'<LoadBalancer>.*?</LoadBalancer>\s*<Path>.*?</Path>',
+                    f'<LoadBalancer>\n      <Server name="{target_server_name}"/>\n    </LoadBalancer>\n    <Path>/api/v1</Path>',
+                    content,
+                    flags=re.DOTALL
+                )
+            else:
+                return False, f"No URL or LoadBalancer found in {proxy_name} target endpoint"
+            
+            with open(proxy_path, "w", encoding="utf-8") as f:
+                f.write(updated_content)
+            
+            return True, f"Updated proxy {proxy_name} to use target server {target_server_name}"
+            
+        except (PermissionError, OSError) as e:
+            return False, f"Cannot write to proxy file {proxy_path}: {e}"
+        except re.error as e:
+            return False, f"Regex error updating proxy {proxy_name}: {e}"
+        except Exception as e:
+            return False, f"Unexpected error updating proxy {proxy_name}: {e}"
+
+    def create_target_server_direct(self, target_server_payload: Dict[str, Any]) -> tuple[bool, str]:
+        """
+        Create a Target Server directly in Apigee X using the provided payload.
+        Exactly matches the working KvmToTargetServer.py script.
+        """
+        try:
+            url = f"{self.apigeex_mgmt_url}{self.apigeex_org_name}/environments/{self.apigeex_env}/targetservers"
+            
+            headers = {
+                "Authorization": f"Bearer {self.apigeex_token}",
+                "Content-Type": "application/json"
+            }
+            
+            # Make the exact same request as the working script
+            response = requests.post(url, headers=headers, json=target_server_payload, timeout=30)
+            
+            if response.status_code in [200, 201]:
+                return True, f"Target Server '{target_server_payload['name']}' created successfully"
+            else:
+                return False, f"Failed to create Target Server: {response.text}"
+                
+        except requests.exceptions.RequestException as e:
+            return False, f"Network error creating Target Server: {str(e)}"
+        except Exception as e:
+            return False, f"Error creating Target Server: {str(e)}"
+
     def resource_exists(self, resource_type: str, resource_name: str) -> bool:
         base = f"{self.apigeex_mgmt_url.rstrip('/')}/{self.apigeex_org_name}"
 
@@ -926,3 +1002,51 @@ class ApigeeXMigrator:
             },
             "details": results
         }
+    def update_proxy_target_endpoint_fixed(self, proxy_name: str, target_server_name: str, proxy_folder: str) -> tuple[bool, str]:
+        """Fixed version - Update proxy target endpoint to use target server with proper error handling"""
+        import re
+        import os
+        
+        proxy_path = os.path.join(proxy_folder, proxy_name, "apiproxy", "targets", "default.xml")
+        
+        if not os.path.exists(proxy_path):
+            return False, f"Proxy target file not found: {proxy_path}"
+        
+        # Read file content
+        try:
+            with open(proxy_path, "r", encoding="utf-8") as f:
+                content = f.read()
+        except (FileNotFoundError, PermissionError) as e:
+            return False, f"Cannot read proxy file {proxy_path}: {e}"
+        except UnicodeDecodeError as e:
+            return False, f"Encoding error reading {proxy_path}: {e}"
+
+        # Process content with proper scoping
+        try:
+            if "<URL>" in content:
+                updated_content = re.sub(
+                    r'<URL>.*?</URL>',
+                    f'<LoadBalancer>\n      <Server name="{target_server_name}"/>\n    </LoadBalancer>\n    <Path>/api/v1</Path>',
+                    content
+                )
+            elif "<LoadBalancer>" in content:
+                updated_content = re.sub(
+                    r'<LoadBalancer>.*?</LoadBalancer>\s*<Path>.*?</Path>',
+                    f'<LoadBalancer>\n      <Server name="{target_server_name}"/>\n    </LoadBalancer>\n    <Path>/api/v1</Path>',
+                    content,
+                    flags=re.DOTALL
+                )
+            else:
+                return False, f"No URL or LoadBalancer found in {proxy_name} target endpoint"
+            
+            with open(proxy_path, "w", encoding="utf-8") as f:
+                f.write(updated_content)
+            
+            return True, f"Updated proxy {proxy_name} to use target server {target_server_name}"
+            
+        except (PermissionError, OSError) as e:
+            return False, f"Cannot write to proxy file {proxy_path}: {e}"
+        except re.error as e:
+            return False, f"Regex error updating proxy {proxy_name}: {e}"
+        except Exception as e:
+            return False, f"Unexpected error updating proxy {proxy_name}: {e}"

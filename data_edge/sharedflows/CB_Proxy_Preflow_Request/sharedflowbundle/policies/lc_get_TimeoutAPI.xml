@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupCache async="false" continueOnError="false" enabled="true" name="lc_get_TimeoutAPI">
+    <DisplayName>lc_get_TimeoutAPI</DisplayName>
+    <Properties/>
+    <CacheKey>
+        <!--<KeyFragment>timeoutAPI</KeyFragment>-->
+        <KeyFragment ref="proxyPath"/>
+    </CacheKey>
+    <CacheLookupTimeoutInSeconds>120</CacheLookupTimeoutInSeconds>
+    <Scope>Global</Scope>
+    <AssignTo>timeoutAPI</AssignTo>
+</LookupCache>

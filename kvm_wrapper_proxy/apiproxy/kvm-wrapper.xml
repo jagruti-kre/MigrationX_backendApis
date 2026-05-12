@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy name="kvm-wrapper">
+    <DisplayName>KVM Wrapper Proxy</DisplayName>
+    <Policies>
+        <Policy>ReadKVM</Policy>
+        <Policy>BuildResponse</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <TargetEndpoints/>
+</APIProxy>

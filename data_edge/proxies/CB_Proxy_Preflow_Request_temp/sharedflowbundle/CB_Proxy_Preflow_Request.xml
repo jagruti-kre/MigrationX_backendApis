@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlowBundle revision="11" name="CB_Proxy_Preflow_Request">
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1590518377772</CreatedAt>
+    <CreatedBy>snehansu.bhuyan@bcbsma.com</CreatedBy>
+    <Description>This shared flow is implemented for Circuit Breaker Proxy preflow request </Description>
+    <DisplayName>CB_Proxy_Preflow_Request</DisplayName>
+    <LastModifiedAt>1616507734195</LastModifiedAt>
+    <LastModifiedBy>sneha.suganthir@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:6b07619260b8fd699cf317c9ff52689380d31b5292bc2e8d8357b931922e7ec1cb81a3bf9bc04008177dfe747ef09565a2ae3899bf2ce20a84f37d4f5ba51b72:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>JS_ExtractAPIDetails</Policy>
+        <Policy>JS_FormKeyName</Policy>
+        <Policy>KVM_Create_Update_Entriess</Policy>
+        <Policy>KVM_RetrieveAPIDetails</Policy>
+        <Policy>LookupCountValue</Policy>
+        <Policy>PopulateCountValue</Policy>
+        <Policy>am cb_details</Policy>
+        <Policy>am_emailAlert_payload</Policy>
+        <Policy>am_get_manual_trip_circuit_var</Policy>
+        <Policy>am_trip_circuit_value</Policy>
+        <Policy>ev_getTimeoutAPI_info</Policy>
+        <Policy>js_count_maxTimeout</Policy>
+        <Policy>js_setValues</Policy>
+        <Policy>kvm-getCircuitBreaker</Policy>
+        <Policy>kvm-get_manual_CircuitBreaker</Policy>
+        <Policy>kvm_delete_timeoutAPI</Policy>
+        <Policy>kvm_get_manual_trip_circuit_var</Policy>
+        <Policy>kvm_update_timeoutAPI</Policy>
+        <Policy>lc_get_TimeoutAPI</Policy>
+        <Policy>lc_get_successAPI</Policy>
+        <Policy>sc_emailAlert</Policy>
+    </Policies>
+    <Resources>
+        <Resource>jsc://JS_ExtractAPIDetails.js</Resource>
+        <Resource>jsc://JS_FormKeyName.js</Resource>
+        <Resource>jsc://js_count_maxTimeout.js</Resource>
+        <Resource>jsc://js_setValues.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <subType>SharedFlow</subType>
+    <SharedFlows>
+        <SharedFlow>default</SharedFlow>
+    </SharedFlows>
+</SharedFlowBundle>

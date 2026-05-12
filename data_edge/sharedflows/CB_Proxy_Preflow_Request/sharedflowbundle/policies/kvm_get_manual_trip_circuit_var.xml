@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_get_manual_trip_circuit_var" mapIdentifier="circuit_breaker_timeout ">
+    <DisplayName>kvm_get_manual_trip_circuit_var</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>20</ExpiryTimeInSecs>
+    <Get assignTo="private.ManualTripCircuitVar" index="1">
+        <Key>
+            <Parameter>manual_trip_circuit</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.authorization_token" index="1">
+        <Key>
+            <Parameter>sendgrid_authorization_token</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.email" index="1">
+        <Key>
+            <Parameter>email_trip_circuit</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.email_enable_disable" index="1">
+        <Key>
+            <Parameter>sendgrid_email_enable_disable</Parameter>
+        </Key>
+    </Get>
+    <Get assignTo="private.template_id" index="1">
+        <Key>
+            <Parameter>sendgrid_template_id</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

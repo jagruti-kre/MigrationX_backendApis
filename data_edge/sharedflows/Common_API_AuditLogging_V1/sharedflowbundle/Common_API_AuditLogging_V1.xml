@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlowBundle revision="1" name="Common_API_AuditLogging_V1">
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1620308849454</CreatedAt>
+    <CreatedBy>vamsi.sanagapally@bcbsma.com</CreatedBy>
+    <Description>undefined</Description>
+    <DisplayName>ML-Logging</DisplayName>
+    <LastModifiedAt>1620308849454</LastModifiedAt>
+    <LastModifiedBy>vamsi.sanagapally@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:bbbf02a03f9450b01ef32e1fe3995ad5d9a52105853aa6ee68e6c66bce993188871ab8e8354cc88ee9c19edc674c07320c67387f95b3c089e40b76aafc9b7fa2:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>ML_CommonAPIAuditLoggingV1</Policy>
+    </Policies>
+    <Resources/>
+    <Spec></Spec>
+    <subType>SharedFlow</subType>
+    <SharedFlows>
+        <SharedFlow>default</SharedFlow>
+    </SharedFlows>
+</SharedFlowBundle>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="ML_CommonAPIAuditLoggingV1" version="SHA-512:b24cc2bcc1760f79ea2ff587a91ef5255a37d26ac9a7be5432f17f3a129c7a4e91ca7e903a10241f2bb061b560e4013b4d2dd4524d59064ab1190c401a49cb13"/>
+    </Policies>
+    <ProxyEndpoints/>
+    <Resources/>
+    <SharedFlows>
+        <VersionInfo resourceName="default" version="SHA-512:c6bb5ee12acc84e73d4bc5bfdd65842b484d978c9d569d42ee8960bd5f46bcd0424655aa2a3c4e4f443f7c103b109088235781935ee83dfefef70e1fdbc54bff"/>
+    </SharedFlows>
+    <TargetEndpoints/>
+</Manifest>

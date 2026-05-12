@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="JS_ExtractVarMock" version="SHA-512:6733cf54f995e6f321f50724e2e61308026466fd02da2a2735a13b7b37a0dc73a866cd91af6eaee8039d712842f3d5d16d770a12f27dcb67b2f20fd697621bb7"/>
+        <VersionInfo resourceName="am_dcEnvVars" version="SHA-512:3aa3fc6561ca28191ea2bb0e2ba67dab40b7a19c3dd89cc610dfce1b757abadc182b0feb5f2e0417df46df79ea2772e3675fd69fb6553787db46778ec166257b"/>
+        <VersionInfo resourceName="am_mockResponse" version="SHA-512:01a9cad065828d47b0f433e8ecc94f5b777cdcb4451878400d0b9b897efcd2e1bba85eb24312d08f90ddc69d0899f312d023a4f1c66133bb7227de228e412fd2"/>
+        <VersionInfo resourceName="fc_corsHandler" version="SHA-512:0d29a278eba07129d56da184e2303976ed723170c33613f2d2f2f9e8bf4f39fe3fbc3db1ac4b10812a6cfd3e7db1106335cf4ecc227b16f4a67aa014f521733d"/>
+        <VersionInfo resourceName="fc_faultHandler" version="SHA-512:30d0759e42b405ccd88cba0a2bd238f169325414214ea7e5e291c007e5f172c0eba03a52fef55ca87b9c203081b2393a98167408e5111518142275a1c2f06ffa"/>
+        <VersionInfo resourceName="fc_validateAccess" version="SHA-512:0333fe4351818b0f78a460fe6136c63736b34fa3d5d5931f59aabb75007bd7a0527db95b5df92f86623b510a788593eaef210ed7d1ce3157605dbfb22ab773de"/>
+        <VersionInfo resourceName="js_addIDs" version="SHA-512:177fd89ad214ab6623b2b476c39b7ce41c857d66ad009fa5c0f86963b8a49aa0e2f568d4002cf3591ab151806b331ffa092ca2b8848b5b39b3e9d4e104347c83"/>
+        <VersionInfo resourceName="js_addTempID" version="SHA-512:5749035e5e7f531dc1ae4b11d048a5e100828336164223371f07cf1ed282eb409079f9b4155dc549ffa7338507bf0a07c1397351e93fcb347f997e8ccbe144fe"/>
+        <VersionInfo resourceName="js_fixTargetPath" version="SHA-512:55672470ce2a88102ad9f91ddc94c8a6f8e18392326d8750479962e42e85c8d81a2988856f473a36ac2aa6c0aa227a5c768eb0631cf8195f9a37c7dc7b8b1bef"/>
+        <VersionInfo resourceName="js_testResult" version="SHA-512:56e5c9f42014f3426b22ce7d4a38a3e2895df5019962f0fbb7c6ad9ae666382e48a470578c5a84d506f8e055185a732293ebd817a3549400c37ee8ff3b190473"/>
+        <VersionInfo resourceName="kvm_retrieveEnvironmentVars" version="SHA-512:c00dcb2f25d90f6eb49a61722e38b0aa2926e66fd1a4e804228053408fae7df42674d853c2f8ebc7cb70f14ef96f1e34bc80e47b4628a5eb555ab9e5731870a4"/>
+        <VersionInfo resourceName="kvm_retrieveMockResponse" version="SHA-512:e9e03811b12da53e1d3358aec5408b876ff46fc440b8e4511ebb2864bcefaefc0c4dabeed00ee263d5f539747a7fc571a1d729d2fc6ec3ea0a5203cf3f91aec4"/>
+        <VersionInfo resourceName="kvm_retrieveUserId" version="SHA-512:5c04bffddc5fd6b3c4d0a3a69105e0775d3751e91c5c29f400b1f8e137fe6ee9d08852190fda6cf7ef0de5b8d0e748ef430fb2318cacc5d9c33967f77420db56"/>
+        <VersionInfo resourceName="rf_badResponse" version="SHA-512:601b9c0f4d72999f7978972ab292906fac26464361607145225903f94e82c406a778775157199146fa8919865fb2d6e9ba2079c41a10c20c88026dd6098845dc"/>
+        <VersionInfo resourceName="rf_unknownRequest" version="SHA-512:e28acf8933d3132bb3821e18c484f2530cd03e43ad21a4bd130b21f8108324f8bfc79e6f6893c144568bfe44b954a4c873ef09e050c6ed74e2b661ac65c655e8"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="web_homepage" version="SHA-512:4d9f469c5aedeb91bbc20161c81dc93c719d60604b809dd84446ca09f6f0540883e198fbb9e8da9cef8a85a838c05ebc9e3888fe2a8353bf843b60eb913b817b"/>
+    </ProxyEndpoints>
+    <Resources>
+        <VersionInfo resourceName="jsc://JS_ExtractVarMock.js" version="SHA-512:788794693dd7c0f7ade372e38a071f2ef2eb31abbaf48a86e3320252f8ca2fa07c5a4dd22bbf92e79aeeae00f2b4d4d6ef9ba64042b1c3a55f7320094ee35351"/>
+        <VersionInfo resourceName="jsc://js_addIDs.js" version="SHA-512:c981064031bace78d3b582ca3ba86892ebec9cff3eac996db0a30aa2ce0b4dd18846c0f96a3859719b7d1da3bf9e7984c460cdc147dd2a214e91e67a11be5c89"/>
+        <VersionInfo resourceName="jsc://js_addTempID.js" version="SHA-512:b194634808c6160662204d5a496bbeedfe5e31b03921ee46011b8c3fe8ee46412589d41733b0578a413fb92518e9bf80ab60279fc2837ce3a40093bf016a11fa"/>
+        <VersionInfo resourceName="jsc://js_fixTargetPath.js" version="SHA-512:b48ce163c13dc55422f86a2e4a9cc4c904ba12367380e641dde0894b29666a391ea99a8209f464e0931cb7f7ba4794b681a8434a60d00298a19c032a32068662"/>
+        <VersionInfo resourceName="jsc://js_testResult.js" version="SHA-512:0325b229882d8c24a2cea2b0a7bfe845e4904790d0e7acaf25f939211765c175ca7cde7c5be3e72fe74dc5a00debb27fab08122e3317e11c41b5d9f9af73cbfd"/>
+    </Resources>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:a13dd0a9be0caf436140bd279bbc1247ae9016ba2c86db73bb894f2998d18a71a69ecca125f24b28cb1e64271ba923dd66a97e1d776ec6a714b123f5026b9e9a"/>
+    </TargetEndpoints>
+</Manifest>

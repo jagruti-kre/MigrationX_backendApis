@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_FADProfile" mapIdentifier="MyBlue_Sales_Demo_Fad_Profile">
+    <DisplayName>kvm_retrieveMockResponse_FADProfile</DisplayName>
+    <Properties/>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter ref="profileKvmKey"/>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

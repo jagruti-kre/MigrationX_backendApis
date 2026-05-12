@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_FadCity" mapIdentifier="MyBlue_Sales_Demo_Fad_City">
+    <DisplayName>kvm_retrieveMockResponse_FadCity</DisplayName>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter>fad_city</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ServiceCallout async="false" continueOnError="false" enabled="true" name="sc_emailAlert">
+    <DisplayName>sc_emailAlert</DisplayName>
+    <Properties/>
+    <Request>
+        <Set>
+            <Headers>
+                <Header name="Accept">application/json</Header>
+                <Header name="Authorization">{authorization_token}</Header>
+            </Headers>
+            <Verb>POST</Verb>
+            <Payload contentType="application/json"> {
+  "personalizations": [
+    {
+    "dynamic_template_data": {
+              "APIName":"{proxyPath}"
+      },
+	
+      "to": [
+        {
+          "email": "{email}"
+        }
+      ]
+
+    }]
+  ,
+  "from": {
+    "email": "donotreply@bcbsma.com",
+    "name": "Blue Cross Blue Shield of MA"
+  },
+  "template_id": "{template_id}"
+}
+</Payload>
+        </Set>
+        <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+    </Request>
+    <Response>calloutResponse</Response>
+    <HTTPTargetConnection>
+        <Properties/>
+        <URL>https://api.sendgrid.com/v3/mail/send</URL>
+    </HTTPTargetConnection>
+</ServiceCallout>

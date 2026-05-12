@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupCache async="false" continueOnError="false" enabled="true" name="lc_get_successAPI">
+    <DisplayName>lc_get_successAPI</DisplayName>
+    <Properties/>
+    <CacheKey>
+        <KeyFragment>successProxy</KeyFragment>
+    </CacheKey>
+    <!-- <CacheResource>mytarget.path</CacheResource>-->
+    <CacheLookupTimeoutInSeconds>30</CacheLookupTimeoutInSeconds>
+    <Scope>Global</Scope>
+    <AssignTo>successProxy</AssignTo>
+</LookupCache>

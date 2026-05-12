@@ -1,6 +1,9 @@
 """Assessment engine to analyze migration readiness of Edge resources"""
 from typing import Dict, List, Any
 import logging
+import pandas as pd
+from datetime import datetime
+import os
 
 logger = logging.getLogger(__name__)
 
@@ -474,3 +477,262 @@ class MigrationAssessment:
             self.assessment_results["overall_status"] = "needs_attention"
         else:
             self.assessment_results["overall_status"] = "ready"
+    
+    def export_to_excel(self, output_path: str = None, progress_callback=None) -> str:
+        """Export assessment results to Excel file with progress tracking"""
+        if not output_path:
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            output_path = f"migration_assessment_{timestamp}.xlsx"
+        
+        total_steps = 9
+        current_step = 0
+        
+        def update_progress(step_name):
+            nonlocal current_step
+            current_step += 1
+            if progress_callback:
+                progress_callback(current_step, total_steps, step_name)
+            logger.info(f"Excel Export Progress: {current_step}/{total_steps} - {step_name}")
+        
+        # Create Excel writer with optimization
+        with pd.ExcelWriter(output_path, engine='openpyxl', options={'remove_timezone': True}) as writer:
+            update_progress("Creating summary sheet")
+            self._create_summary_sheet(writer)
+            
+            update_progress("Processing API proxies")
+            self._create_proxy_sheet(writer)
+            
+            update_progress("Processing shared flows")
+            self._create_shared_flow_sheet(writer)
+            
+            update_progress("Processing target servers")
+            self._create_target_server_sheet(writer)
+            
+            update_progress("Processing KVMs")
+            self._create_kvm_sheet(writer)
+            
+            update_progress("Processing API products")
+            self._create_api_product_sheet(writer)
+            
+            update_progress("Processing developers")
+            self._create_developer_sheet(writer)
+            
+            update_progress("Processing apps")
+            self._create_app_sheet(writer)
+            
+            update_progress("Creating issues summary")
+            self._create_issues_sheet(writer)
+        
+        update_progress("Excel file generated successfully")
+        return output_path
+    
+    def _create_summary_sheet(self, writer):
+        """Create summary sheet"""
+        summary_data = [
+            ["Resource Type", "Total Count", "Ready", "Needs Attention", "Blocked"],
+            ["API Proxies", self.assessment_results["summary"].get("total_proxies", 0), 
+             len([a for a in self.assessment_results["proxy_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["proxy_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["proxy_assessments"] if a["status"] == "blocked"])],
+            ["Shared Flows", self.assessment_results["summary"].get("total_shared_flows", 0),
+             len([a for a in self.assessment_results["shared_flow_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["shared_flow_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["shared_flow_assessments"] if a["status"] == "blocked"])],
+            ["Target Servers", self.assessment_results["summary"].get("total_target_servers", 0),
+             len([a for a in self.assessment_results["target_server_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["target_server_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["target_server_assessments"] if a["status"] == "blocked"])],
+            ["KVMs", self.assessment_results["summary"].get("total_kvms", 0),
+             len([a for a in self.assessment_results["kvm_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["kvm_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["kvm_assessments"] if a["status"] == "blocked"])],
+            ["API Products", self.assessment_results["summary"].get("total_api_products", 0),
+             len([a for a in self.assessment_results["api_product_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["api_product_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["api_product_assessments"] if a["status"] == "blocked"])],
+            ["Developers", self.assessment_results["summary"].get("total_developers", 0),
+             len([a for a in self.assessment_results["developer_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["developer_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["developer_assessments"] if a["status"] == "blocked"])],
+            ["Apps", self.assessment_results["summary"].get("total_apps", 0),
+             len([a for a in self.assessment_results["app_assessments"] if a["status"] == "ready"]),
+             len([a for a in self.assessment_results["app_assessments"] if a["status"] == "warning"]),
+             len([a for a in self.assessment_results["app_assessments"] if a["status"] == "blocked"])]
+        ]
+        
+        df = pd.DataFrame(summary_data[1:], columns=summary_data[0])
+        df.to_excel(writer, sheet_name='Summary', index=False)
+    
+    def _create_proxy_sheet(self, writer):
+        """Create proxy assessment sheet"""
+        if not self.assessment_results["proxy_assessments"]:
+            return
+        
+        proxy_data = []
+        for assessment in self.assessment_results["proxy_assessments"]:
+            proxy_data.append([
+                assessment["name"],
+                assessment["status"],
+                assessment["policy_analysis"]["total"],
+                assessment["policy_analysis"]["unsupported"],
+                assessment["policy_analysis"]["needs_transformation"],
+                assessment["policy_analysis"]["warnings"],
+                len(assessment["issues"]),
+                len(assessment["warnings"]),
+                "; ".join(assessment["recommendations"])
+            ])
+        
+        columns = ["Name", "Status", "Total Policies", "Unsupported", "Needs Transformation", 
+                  "Policy Warnings", "Issues", "Warnings", "Recommendations"]
+        df = pd.DataFrame(proxy_data, columns=columns)
+        df.to_excel(writer, sheet_name='API Proxies', index=False)
+    
+    def _create_shared_flow_sheet(self, writer):
+        """Create shared flow assessment sheet"""
+        if not self.assessment_results["shared_flow_assessments"]:
+            return
+        
+        sf_data = []
+        for assessment in self.assessment_results["shared_flow_assessments"]:
+            sf_data.append([
+                assessment["name"],
+                assessment["status"],
+                assessment["policy_analysis"]["total"],
+                assessment["policy_analysis"]["unsupported"],
+                assessment["policy_analysis"]["needs_transformation"],
+                assessment["policy_analysis"]["warnings"],
+                len(assessment["issues"]),
+                len(assessment["warnings"])
+            ])
+        
+        columns = ["Name", "Status", "Total Policies", "Unsupported", "Needs Transformation", 
+                  "Policy Warnings", "Issues", "Warnings"]
+        df = pd.DataFrame(sf_data, columns=columns)
+        df.to_excel(writer, sheet_name='Shared Flows', index=False)
+    
+    def _create_target_server_sheet(self, writer):
+        """Create target server assessment sheet"""
+        if not self.assessment_results["target_server_assessments"]:
+            return
+        
+        ts_data = []
+        for assessment in self.assessment_results["target_server_assessments"]:
+            ts_data.append([
+                assessment["name"],
+                assessment["status"],
+                len(assessment["issues"]),
+                len(assessment["warnings"]),
+                "; ".join(assessment["recommendations"])
+            ])
+        
+        columns = ["Name", "Status", "Issues", "Warnings", "Recommendations"]
+        df = pd.DataFrame(ts_data, columns=columns)
+        df.to_excel(writer, sheet_name='Target Servers', index=False)
+    
+    def _create_kvm_sheet(self, writer):
+        """Create KVM assessment sheet"""
+        if not self.assessment_results["kvm_assessments"]:
+            return
+        
+        kvm_data = []
+        for assessment in self.assessment_results["kvm_assessments"]:
+            kvm_data.append([
+                assessment["name"],
+                assessment["status"],
+                len(assessment["issues"]),
+                len(assessment["warnings"])
+            ])
+        
+        columns = ["Name", "Status", "Issues", "Warnings"]
+        df = pd.DataFrame(kvm_data, columns=columns)
+        df.to_excel(writer, sheet_name='KVMs', index=False)
+    
+    def _create_api_product_sheet(self, writer):
+        """Create API product assessment sheet"""
+        if not self.assessment_results["api_product_assessments"]:
+            return
+        
+        product_data = []
+        for assessment in self.assessment_results["api_product_assessments"]:
+            product_data.append([
+                assessment["name"],
+                assessment["status"],
+                len(assessment["issues"]),
+                len(assessment["warnings"])
+            ])
+        
+        columns = ["Name", "Status", "Issues", "Warnings"]
+        df = pd.DataFrame(product_data, columns=columns)
+        df.to_excel(writer, sheet_name='API Products', index=False)
+    
+    def _create_developer_sheet(self, writer):
+        """Create developer assessment sheet"""
+        if not self.assessment_results["developer_assessments"]:
+            return
+        
+        dev_data = []
+        for assessment in self.assessment_results["developer_assessments"]:
+            dev_data.append([
+                assessment["name"],
+                assessment["status"],
+                len(assessment["issues"]),
+                len(assessment["warnings"])
+            ])
+        
+        columns = ["Name", "Status", "Issues", "Warnings"]
+        df = pd.DataFrame(dev_data, columns=columns)
+        df.to_excel(writer, sheet_name='Developers', index=False)
+    
+    def _create_app_sheet(self, writer):
+        """Create app assessment sheet"""
+        if not self.assessment_results["app_assessments"]:
+            return
+        
+        app_data = []
+        for assessment in self.assessment_results["app_assessments"]:
+            app_data.append([
+                assessment["name"],
+                assessment["status"],
+                len(assessment["issues"]),
+                len(assessment["warnings"]),
+                assessment.get("credentials_count", 0)
+            ])
+        
+        columns = ["Name", "Status", "Issues", "Warnings", "Credentials Count"]
+        df = pd.DataFrame(app_data, columns=columns)
+        df.to_excel(writer, sheet_name='Apps', index=False)
+    
+    def _create_issues_sheet(self, writer):
+        """Create detailed issues and warnings sheet"""
+        issues_data = []
+        
+        # Collect all issues and warnings
+        for assessment in (self.assessment_results["proxy_assessments"] + 
+                          self.assessment_results["shared_flow_assessments"]):
+            for issue in assessment.get("issues", []):
+                issues_data.append([
+                    assessment["name"],
+                    assessment["type"],
+                    "Issue",
+                    issue.get("severity", "high"),
+                    issue.get("policy", "N/A"),
+                    issue.get("type", issue.get("field", "N/A")),
+                    issue.get("message", "")
+                ])
+            
+            for warning in assessment.get("warnings", []):
+                issues_data.append([
+                    assessment["name"],
+                    assessment["type"],
+                    "Warning",
+                    warning.get("severity", "medium"),
+                    warning.get("policy", "N/A"),
+                    warning.get("type", warning.get("field", "N/A")),
+                    warning.get("message", "")
+                ])
+        
+        if issues_data:
+            columns = ["Resource Name", "Resource Type", "Issue Type", "Severity", 
+                      "Policy/Field", "Type", "Message"]
+            df = pd.DataFrame(issues_data, columns=columns)
+            df.to_excel(writer, sheet_name='Issues & Warnings', index=False)

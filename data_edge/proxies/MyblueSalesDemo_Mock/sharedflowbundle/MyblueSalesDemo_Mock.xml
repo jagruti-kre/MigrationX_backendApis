@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SharedFlowBundle revision="8" name="MyblueSalesDemo_Mock">
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1614026060091</CreatedAt>
+    <CreatedBy>sushobhan.mondal@bcbsma.com</CreatedBy>
+    <Description>Shared flow to retrieve mock responses from kvm for salesdemo</Description>
+    <DisplayName>web_myblueSales_Mock</DisplayName>
+    <LastModifiedAt>1625491709283</LastModifiedAt>
+    <LastModifiedBy>sushobhan.mondal@bcbsma.com</LastModifiedBy>
+    <ManifestVersion>SHA-512:3197066daa0c6669eddb2748980568a09d481fc673ab7b40cf3c98a3b534e464c6d2dadfe2f774b157d35cf01a36ed84701800ae69bbdbd53c4a70ba1b0adf3e:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>EV-GetUserIdIn</Policy>
+        <Policy>JS-SetCardName</Policy>
+        <Policy>JS-SetProfessionalKey</Policy>
+        <Policy>JS-SetProfileKey</Policy>
+        <Policy>JS-SetSearchKey</Policy>
+        <Policy>JS_CaseInsensitive</Policy>
+        <Policy>JS_ExtractVarMock</Policy>
+        <Policy>ParseJsonResponse</Policy>
+        <Policy>kvm_retrieveMockResponse_CardImage</Policy>
+        <Policy>kvm_retrieveMockResponse_Cards</Policy>
+        <Policy>kvm_retrieveMockResponse_Claims</Policy>
+        <Policy>kvm_retrieveMockResponse_ClaimsEOB</Policy>
+        <Policy>kvm_retrieveMockResponse_FAD</Policy>
+        <Policy>kvm_retrieveMockResponse_FADProfessional</Policy>
+        <Policy>kvm_retrieveMockResponse_FADProfile</Policy>
+        <Policy>kvm_retrieveMockResponse_FADProviders</Policy>
+        <Policy>kvm_retrieveMockResponse_FadAutoComplete</Policy>
+        <Policy>kvm_retrieveMockResponse_FadCity</Policy>
+        <Policy>kvm_retrieveMockResponse_Financials</Policy>
+        <Policy>kvm_retrieveMockResponse_Fitness</Policy>
+        <Policy>kvm_retrieveMockResponse_Homepage</Policy>
+        <Policy>kvm_retrieveMockResponse_Insurance</Policy>
+        <Policy>kvm_retrieveMockResponse_Login</Policy>
+        <Policy>kvm_retrieveMockResponse_Logout</Policy>
+        <Policy>kvm_retrieveMockResponse_Medications</Policy>
+        <Policy>kvm_retrieveMockResponse_MyDoctor</Policy>
+        <Policy>kvm_retrieveMockResponse_MyInbox</Policy>
+        <Policy>kvm_retrieveMockResponse_MyProfile</Policy>
+        <Policy>kvm_retrieveMockResponse_PAndB</Policy>
+        <Policy>kvm_retrieveMockResponse_Preferences</Policy>
+        <Policy>kvm_retrieveMockResponse_TaxForms</Policy>
+        <Policy>kvm_retrieveUserId</Policy>
+    </Policies>
+    <Resources>
+        <Resource>jsc://JS-SetCardName.js</Resource>
+        <Resource>jsc://JS-SetProfessionalKey.js</Resource>
+        <Resource>jsc://JS-SetProfileKey.js</Resource>
+        <Resource>jsc://JS-SetSearchKey.js</Resource>
+        <Resource>jsc://JS_CaseInsensitive.js</Resource>
+        <Resource>jsc://JS_ExtractVarMock.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <subType>SharedFlow</subType>
+    <SharedFlows>
+        <SharedFlow>default</SharedFlow>
+    </SharedFlows>
+</SharedFlowBundle>

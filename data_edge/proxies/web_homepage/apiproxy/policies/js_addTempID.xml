@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Javascript async="false" continueOnError="false" enabled="true" timeLimit="200" name="js_addTempID">
+    <DisplayName>js_addTempID</DisplayName>
+    <Properties/>
+    <ResourceURL>jsc://js_addTempID.js</ResourceURL>
+</Javascript>

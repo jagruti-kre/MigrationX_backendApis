@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_retrieveMockResponse_Cards" mapIdentifier="MyBlue_Sales_Demo_Cards">
+    <DisplayName>kvm_retrieveMockResponse_Cards</DisplayName>
+    <Get assignTo="private.kvmResponse">
+        <Key>
+            <Parameter ref="useridin"/>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

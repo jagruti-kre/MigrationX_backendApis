@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="am cb_details">
+    <DisplayName>am cb_details</DisplayName>
+    <AssignVariable>
+        <Name>hourmincache</Name>
+        <Ref>private.hourmincache</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>targetdetails</Name>
+        <Ref>private.targetdetails</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>CBDate</Name>
+        <Ref>private.CBDate</Ref>
+    </AssignVariable>
+    <AssignVariable>
+        <Name>CBDailyAPIDetails</Name>
+        <Ref>private.CBDailyAPIDetails</Ref>
+    </AssignVariable>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>

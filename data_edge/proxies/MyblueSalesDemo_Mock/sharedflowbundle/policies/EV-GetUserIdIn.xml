@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ExtractVariables async="false" continueOnError="false" enabled="true" name="EV-GetUserIdIn">
+    <DisplayName>EV-GetUserIdIn</DisplayName>
+    <JSONPayload>
+        <Variable name="useridin">
+            <JSONPath ignoreCase="true">$.member.useridin</JSONPath>
+        </Variable>
+    </JSONPayload>
+</ExtractVariables>

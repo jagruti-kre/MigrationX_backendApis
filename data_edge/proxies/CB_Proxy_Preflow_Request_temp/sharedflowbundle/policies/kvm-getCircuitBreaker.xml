@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" name="kvm-getCircuitBreaker" mapIdentifier="circuit_breaker_timeout" enabled="true">
+    <DisplayName>kvm_get_timeoutAPI_value</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Get assignTo="private.apiName" index="1">
+        <Key>
+            <Parameter ref="failedProxy"/>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

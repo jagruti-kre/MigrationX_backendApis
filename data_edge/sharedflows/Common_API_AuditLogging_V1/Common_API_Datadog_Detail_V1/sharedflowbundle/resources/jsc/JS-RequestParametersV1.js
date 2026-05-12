@@ -1,0 +1,1 @@
+context.setVariable("requestUrl", context.getVariable("client.scheme") + "://" + context.getVariable("request.header.host") + context.getVariable("request.uri"));

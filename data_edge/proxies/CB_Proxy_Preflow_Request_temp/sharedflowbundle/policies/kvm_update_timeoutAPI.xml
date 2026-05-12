@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="kvm_update_timeoutAPI" mapIdentifier="circuit_breaker_timeout">
+    <DisplayName>kvm_update_timeoutAPI</DisplayName>
+    <Properties/>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <Put override="true">
+        <Key>
+            <Parameter ref="failedProxy"/>
+        </Key>
+        <Value>true</Value>
+    </Put>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>

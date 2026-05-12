@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage async="false" continueOnError="false" enabled="true" name="am_trip_circuit_value">
+    <DisplayName>am_trip_circuit_value</DisplayName>
+    <Properties/>
+    <AssignVariable>
+        <Name>kvmvalue</Name>
+        <Ref>private.apiName</Ref>
+    </AssignVariable>
+    <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+    <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>
